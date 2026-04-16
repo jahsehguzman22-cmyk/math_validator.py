@@ -1,0 +1,7 @@
+import numpy as np
+print("Math Validator Ready")
+np.random.seed(42)
+def validate_linear_system(A, b, expected_x):
+    x = np.linalg.solve(A, b)
+    return np.allclose(x, expected_x)
+print(validate_linear_system([[2,1],[1,3]], [5,7], [1.4, 1.6]))
